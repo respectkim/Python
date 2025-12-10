@@ -1,0 +1,2 @@
+C:\Users\Admin\AppData\Local\Programs\Python\Python314\python.exe c:/Users/Admin/MBCA/Python/Project/ex17_function4_file.py
+C:\Users\Admin\AppData\Local\Programs\Python\Python314\python.exe c:/Users/Admin/MBCA/Python/Project/ex17_function4_file.py
